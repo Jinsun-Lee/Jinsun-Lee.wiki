@@ -1,1 +1,0 @@
-https://github.com/Jinsun-Lee/Github-template/issues/3
